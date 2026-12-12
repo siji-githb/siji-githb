@@ -18,7 +18,7 @@ I'm a BSIT student at **Cebu Roosevelt Memorial Colleges (CRMC)**, College of Co
 ### 🎯 Current Focus
 - 🛠️ Building **Secret Projects** — secret ngani
 - 🎨 Exploring UI/UX design principles and design systems
-- 📚 Studying full-stack patterns: React/Vite + RestAPI + LaravelPHP
+- 📚 Studying full-stack patterns: React/Vite + Tailwind + Laravel
 - 📫 Reach me at **crisjeemonterola@gmail.com**
 
 ---
