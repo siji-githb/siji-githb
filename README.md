@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Banner: generate your own at https://capsule-render.vercel.app/ and swap the URL below -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=timeGradient&section=header&reversal=false&text=AI+Enthusiast+%2F+Agentic+Coding&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&animation=twinkling&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=timeGradient&section=header&reversal=false&text=AI+Enthusiast+%C2%B7+Agentic+Coding&textBg=false&fontSize=50&fontAlign=50&fontAlignY=50&animation=twinkling&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60"/>
 
 
 # Hi, I'm CJ 👋
