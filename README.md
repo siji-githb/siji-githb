@@ -13,7 +13,7 @@
 
 <br/>
 
-I design and ship full-stack systems end-to-end — data model, API, and front-end — for real operational problems. My focus is on **AI-assisted and agentic workflows**: treating LLMs as a core architectural component rather than a bolted-on feature. I care about shipping things that are tested and maintainable, not just demo-ready, and I bring a UI/UX lens to every build.
+I design and ship full-stack systems end-to-end for real operational problems. My focus is on **AI-assisted and agentic workflows**: treating LLMs as a core architectural component rather than a bolted-on feature. I care about shipping things that are tested and maintainable, not just demo-ready, and I bring a UI/UX lens to every build.
 
 </div>
 
