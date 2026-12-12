@@ -23,30 +23,6 @@ I'm a BSIT student at **Cebu Roosevelt Memorial Colleges (CRMC)**, College of Co
 
 ---
 
-### 📌 Pinned Projects
-
-<table>
-<tr>
-<td width="50%">
-
-**[CampusFlow](https://github.com/siji-githb/CampusFlow)**
-A registrar queue and appointment system for CRMC. React 18 + Vite frontend, FastAPI backend, Supabase (Postgres/Auth/Realtime), OpenAI-powered insights. Capstone project evaluated against ISO 25010.
-
-`React` `Vite` `FastAPI` `Supabase`
-
-</td>
-<td width="50%">
-
-**Lumivé**
-A cosmetic skincare e-commerce platform. Laravel + Sanctum API backend with a standalone Vue + Vite frontend, Tailwind CSS styling.
-
-`Laravel` `Vue` `Tailwind`
-
-</td>
-</tr>
-</table>
-
----
 
 ### 🧰 Tech Stack
 
